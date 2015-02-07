@@ -1,5 +1,5 @@
 Welcome to the Wiki wiki!
 
-```bash
-sudo su
+```lua
+local a = x
 ```
